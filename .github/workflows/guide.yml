@@ -2,7 +2,7 @@ name: Collect guide
 
 on:
   schedule:
-    - cron: '43 0,6,12,18 * * *'
+    - cron: '43 */2 * * *'
   workflow_dispatch:
 
 permissions:
